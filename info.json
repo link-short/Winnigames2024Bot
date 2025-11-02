@@ -1,4 +1,5 @@
 {
   "bot_name": "BotMaker",
-  "start_message": "This is a BotMaker. This bot maked to other users create own bot! Enter command /newbot to create new bot"
+  "start_message": "This is a BotMaker. This bot maked to other users create own bot! Enter command /newbot to create new bot",
+  "newbot_message": "Okay. What's your bot name?"
 }
